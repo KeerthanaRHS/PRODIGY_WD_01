@@ -1,0 +1,54 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation bar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: transparent;
+    padding: 15px 0;
+    transition: background-color 0.3s ease;
+}
+
+/* Navbar after scrolling */
+#navbar.scrolled {
+    background-color: #333;
+}
+
+/* Menu list */
+#navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+/* Menu items */
+#navbar ul li {
+    margin: 0 20px;
+}
+
+/* Menu links */
+#navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+/* Hover effect */
+#navbar ul li a:hover {
+    color: yellow;
+}
+
+/* Page content */
+.content {
+    margin-top: 100px;
+    padding: 20px;
+    height: 2000px;
+    background-color: #f4f4f4;
+}
