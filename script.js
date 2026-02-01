@@ -1,5 +1,5 @@
-// Change navbar style on scroll
-window.addEventListener("scroll", function () {
+// Change navbar style when page is scrolled
+window.addEventListener("scroll", () => {
     const navbar = document.getElementById("navbar");
 
     if (window.scrollY > 50) {
